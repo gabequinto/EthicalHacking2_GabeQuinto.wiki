@@ -2,6 +2,6 @@ In this lab we used a local php server to teach us about local file inclusion vu
 
 Flags:
 
--c : This will tell the php server to look for the file 'php.ini'
--S : This will determine the address and port to use for the server
--t : This will specify the document root for the server
+-c : This will tell the php server to look for the file 'php.ini'  
+-S : This will determine the address and port to use for the server  
+-t : This will specify the document root for the server  
