@@ -13,13 +13,13 @@ you may need be met with a popup regarding permissions. For the purposes of this
 ![image](https://user-images.githubusercontent.com/78443183/196840593-31f7b284-f41f-468b-bb12-0041a16a8815.png)
 
 ### Windows Configuration
-Only small configuration is required to allow this exploit to work. The first configuration is to turn off real-time protection and cloud-delivered protection as this is needed to allow the metasploit module to properly exploit. 
+Only small configuration is required to allow this exploit to work. The first configuration is to turn off real-time protection and cloud-delivered protection as this is needed to allow the metasploit module to properly exploit.   
 ![image](https://user-images.githubusercontent.com/78443183/197417324-ee7ee392-6e5c-4d60-8884-a0bba8b77333.png)
 
-The next configuration needed is to create a 'backup' file where I stored the password hash for a privileged user. The first step to do this is to use the command `reg save hklm\sam c:\sam` and `reg save hklm\system c:\system` to dump the sam and system files. 
+The next configuration needed is to create a 'backup' file where I stored the password hash for a privileged user. The first step to do this is to use the command `reg save hklm\sam c:\sam` and `reg save hklm\system c:\system` to dump the sam and system files.   
 ![image](https://user-images.githubusercontent.com/78443183/197418123-e66fbd40-dbda-4ad3-8b86-af8d9f2bf926.png)
 
-To then extract the actual hashes, transfer these files to a kali box and run the following command `impacket-secretsdump -sam sam -system system LOCAL`
-![image](https://user-images.githubusercontent.com/78443183/197418495-1c9b3132-b9a4-43c0-b5d0-622b86f9a4f8.png)
+To then extract the actual hashes, transfer these files to a kali box and run the following command `impacket-secretsdump -sam sam -system system LOCAL`  
+![image](https://user-images.githubusercontent.com/78443183/197418495-1c9b3132-b9a4-43c0-b5d0-622b86f9a4f8.png)  
 
-Following this hide the admin accounts hash somewhere on the box. Personally, for the purposes of this project I just stored the hash in a text file located in the following directory 'C:\Backups\legolas.txt'. 
+Following this hide the admin accounts hash somewhere on the box. Personally, for the purposes of this project I just stored the hash in a text file located in the following directory 'C:\Backups\legolas.txt'.   
