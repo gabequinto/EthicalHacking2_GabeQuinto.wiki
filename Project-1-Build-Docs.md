@@ -28,7 +28,7 @@ Following this hide the admin accounts hash somewhere on the box. Personally, fo
 
 
 
-To allow ssh connections to the target open-ssh needs to be installed. To do this first go to 'Apps & features' and select 'optional features' 
+The next configuration is to allow ssh connections to the target. To do this, open-ssh needs to be installed. First go to 'Apps & features' and select 'optional features' 
 
 ![image](https://user-images.githubusercontent.com/78443183/197583361-46505f7d-a124-4d7c-84cf-ab455eb77687.png)  
  
